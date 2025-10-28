@@ -69,7 +69,7 @@ export function ContactSection() {
     {
       icon: <MapPin className="w-5 h-5" />,
       label: "Location",
-      value: "Bhopal, Madhya Pradesh, India",
+      value: "Banda, Uttar Pradesh, India",
       href: "#",
     },
   ]

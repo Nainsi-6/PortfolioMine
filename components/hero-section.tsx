@@ -18,6 +18,7 @@ export function HeroSection() {
           <Avatar className="w-32 h-32 sm:w-36 sm:h-36 md:w-40 md:h-40 mx-auto mb-4 ring-4 ring-primary/20 animate-float glow-effect">
             <AvatarImage
               src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-OUSdvuKFfpLGY1TAiMOlx6DAYBLBuc.png"
+              // src = ".nainsi-profile.jpg" 
               alt="Nainsi Gupta"
             />
             <AvatarFallback className="text-2xl font-bold bg-primary text-primary-foreground">NG</AvatarFallback>
@@ -31,12 +32,11 @@ export function HeroSection() {
           </h1>
 
           <p className="text-lg sm:text-xl text-muted-foreground mb-6 text-balance">
-            Full Stack Developer | Data Science Enthusiast
+            Full-Stack Developer | Data Scientist | Problem Solver
           </p>
 
           <p className="text-base sm:text-lg text-muted-foreground mb-8 max-w-2xl mx-auto text-pretty">
-            B.Tech Computer Science student specializing in full-stack development with React.js, Node.js, and MongoDB.
-            Passionate about creating scalable web applications and machine learning solutions.
+            Full-Stack SDE proficient in the MERN stack, certified in Generative AI, and experienced in developing scalable solutions that merge web technology with Data Science and NLP.
           </p>
 
           {/* CTA Buttons */}

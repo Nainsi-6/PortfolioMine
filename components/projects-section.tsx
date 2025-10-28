@@ -3,38 +3,12 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
-import { ExternalLink, Github, Calendar, Database, Brain, Users, MapPin, BarChart3, ShoppingCart, Network, Leaf } from "lucide-react"
+import { ExternalLink, Github, Calendar, Database, Brain, Users, MapPin, BarChart3, ShoppingCart, Network, Leaf, Car } from "lucide-react"
 // import { Database, MapPin, Users, Brain, BarChart3, ShoppingCart, Network, Leaf } from "lucide-react";
 
 
 export function ProjectsSection() {
   const projects = [
-    {
-      title: "FreshTrack - Predictive Food Waste & Donation Assistant",
-      description:
-        "Architected a role-based MERN stack platform processing 3,000+ perishable food items daily, achieving 95% spoilage prediction accuracy with real-time color-coded alerts.",
-      longDescription:
-        "Developed an API-driven donation system to automatically connect soon-to-expire food with nearby NGOs, reducing waste and streamlining redistribution. Implemented predictive analytics and rule-based NLP on 1,000+ feedback records.",
-      tech: ["MERN Stack", "NLP", "Analytics", "Machine Learning", "MongoDB"],
-      date: "Jul 2025",
-      github: "https://github.com/Nainsi-6/Fresh-Track", // Replace with actual GitHub link
-      demo: "https://collegeconnectt.onrender.com/", // Replace with actual demo link
-      icon: <Database className="w-5 h-5" />,
-      featured: true,
-    },
-    {
-      title: "NagarTrack - Governance & Issue Tracking Platform",
-      description:
-        "Built a MERN stack platform with 1000+ users to register, choose wards, and file civic complaints with real-time status tracking and Google OAuth integration.",
-      longDescription:
-        "Streamlined submissions via QR code-based access, reducing reporting time by 60%. Leveraged ML models to analyze complaint patterns and forecast high-risk areas with 30% improved resolution accuracy.",
-      tech: ["MERN Stack", "Google OAuth", "Machine Learning", "QR Code", "Analytics"],
-      date: "Apr 2025",
-      github: "https://github.com/Nainsi-6/NagarTrack--", // Replace with actual GitHub link
-      demo: "https://nagartrack-fronntend.onrender.com/", // Replace with actual demo link
-      icon: <MapPin className="w-5 h-5" />,
-      featured: true,
-    },
     {
       title: "CollabCampus - Campus Connect",
       description:
@@ -49,6 +23,48 @@ export function ProjectsSection() {
       featured: true,
     },
     {
+      
+      title: "FreshTrack - Predictive Food Waste & Donation Assistant",
+      description:
+        "Architected a role-based MERN stack platform processing 3,000+ perishable food items daily, achieving 95% spoilage prediction accuracy with real-time color-coded alerts.",
+      longDescription:
+        "Developed an API-driven donation system to automatically connect soon-to-expire food with nearby NGOs, reducing waste and streamlining redistribution. Implemented predictive analytics and rule-based NLP on 1,000+ feedback records.",
+      tech: ["MERN Stack", "NLP", "Analytics", "Machine Learning", "MongoDB"],
+      date: "Jul 2025",
+      github: "https://github.com/Nainsi-6/Fresh-Track", // Replace with actual GitHub link
+      demo: "https://freshtrackfrontend.onrender.com", // Replace with actual demo link
+      icon: <Database className="w-5 h-5" />,
+      featured: true,
+    },
+    {
+  title: "TravelSync - Smart Carpooling Platform",
+  description:
+    "Developed a Next.js + TypeScript platform that intelligently matches users for carpools based on route, time, budget, and gender preferences, optimizing daily commute efficiency.",
+  longDescription:
+    "Engineered a full-stack carpooling system using Prisma ORM and PostgreSQL for real-time route matching and secure trip management. Implemented Context API for seamless global state handling and shadcn/ui for a refined user interface, achieving smooth ride scheduling and 40% faster response times.",
+  tech: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "shadcn/ui", "Context API"],
+  date: "Apr 2025",
+  github: "https://github.com/Nainsi-6/TravelSync---Your-Smart-Ride-Matching-Companion", // Replace with actual GitHub link
+  demo: "https://find-ride-partner-igqy.vercel.app/auth", // Replace with actual demo link
+  icon: <Car className="w-5 h-5" />,
+  featured: true,
+},
+
+    {
+      title: "NagarTrack - Governance & Issue Tracking Platform",
+      description:
+        "Built a MERN stack platform with 1000+ users to register, choose wards, and file civic complaints with real-time status tracking and Google OAuth integration.",
+      longDescription:
+        "Streamlined submissions via QR code-based access, reducing reporting time by 60%. Leveraged ML models to analyze complaint patterns and forecast high-risk areas with 30% improved resolution accuracy.",
+      tech: ["MERN Stack", "Google OAuth", "Machine Learning", "QR Code", "Analytics"],
+      date: "Apr 2025",
+      github: "https://github.com/Nainsi-6/NagarTrack--", // Replace with actual GitHub link
+      demo: "https://nagartrack-fronntend.onrender.com/", // Replace with actual demo link
+      icon: <MapPin className="w-5 h-5" />,
+      featured: true,
+    },
+    
+    {
       title: "Pothole Detection using Deep Learning",
       description:
         "Built a real-time pothole detection system by integrating a trained CNN model (.h5) with OpenCV for live webcam/video stream analysis.",
@@ -57,7 +73,7 @@ export function ProjectsSection() {
       tech: ["Python", "TensorFlow", "OpenCV", "NumPy", "Deep Learning"],
       date: "May 2024",
       github: "https://github.com/Nainsi-6/Pythole-Detection-Using-ML/tree/master", // Replace with actual GitHub link
-      // demo: "#", // Replace with actual demo link
+      demo: "#", // Replace with actual demo link
       icon: <Brain className="w-5 h-5" />,
       featured: true,
     },
@@ -66,7 +82,7 @@ export function ProjectsSection() {
   description:
     "Designed an intelligent MERN-based CRM system enabling customer segmentation, campaign automation, and real-time analytics for targeted marketing.",
   longDescription:
-    "Developed a full-stack CRM system with dynamic segmentation, real-time analytics, and AI-assisted message generation. Integrated Google OAuth, automated campaign scheduling, and predictive insights to improve marketing efficiency by 35%. Implemented secure role-based access and modular dashboards for Admin, Analyst, and Marketing users.",
+    "Developed a full-stack CRM system with dynamic segmentation, real-time analytics, and AI-assisted message generation. Integrated Google OAuth, automated campaign scheduling, and predictive insights to improve marketing efficiency by 35%.",
   tech: [
     "React.js",
     "Node.js",
@@ -89,7 +105,7 @@ export function ProjectsSection() {
   description:
     "Engineered a data-driven machine learning pipeline to predict agricultural yields and recommend optimal crops based on soil and climate conditions.",
   longDescription:
-    "Developed supervised ML models (Random Forest, Gradient Boosting) to analyze multi-dimensional agricultural datasets and forecast crop yields with an R² score of 0.9851. Integrated a separate recommendation system leveraging NPK ratios, temperature, humidity, and rainfall to suggest ideal crops for cultivation. Implemented feature scaling, correlation-based filtering, and hyperparameter tuning to enhance model precision. Designed data visualizations using Matplotlib and Seaborn to interpret environmental dependencies for better decision-making.",
+    "Developed supervised ML models (Random Forest, Gradient Boosting) to analyze multi-dimensional agricultural datasets and forecast crop yields with an R² score of 0.9851. Integrated a separate recommendation system leveraging NPK ratios, temperature, humidity, and rainfall to suggest ideal crops for cultivation. Designed data visualizations using Matplotlib and Seaborn to interpret environmental dependencies for better decision-making.",
   tech: [
     "Python",
     "Scikit-learn",
@@ -111,7 +127,7 @@ export function ProjectsSection() {
   description:
     "Built an AI-powered product recommendation system combining collaborative, content-based, and popularity models with LLM-generated natural-language explanations.",
   longDescription:
-    "Developed a hybrid recommendation engine using FastAPI, MongoDB, and Google Gemini API to deliver personalized product suggestions and AI-generated explanations. Implemented a weighted ensemble combining collaborative filtering, content-based filtering, and popularity models for robust predictions. Designed a Streamlit-based dashboard for real-time recommendations, product browsing, and system analytics. Integrated a caching mechanism, async FastAPI endpoints, and error handling to ensure production reliability. Enabled scalable deployment via Vercel and Streamlit Cloud for smooth full-stack integration.",
+    "Developed a hybrid recommendation engine using FastAPI, MongoDB, and Google Gemini API to deliver personalized product suggestions and AI-generated explanations. Implemented a weighted ensemble combining collaborative filtering, content-based filtering, and popularity models for robust predictions. Designed a Streamlit-based dashboard for real-time recommendations, product browsing, and system analytics",
   tech: [
     "FastAPI",
     "Python",
@@ -124,7 +140,7 @@ export function ProjectsSection() {
   ],
   date: "Aug 2025",
   github: "https://github.com/Nainsi-6/E-commerce-Product-Recommender", // Replace with actual repo once created
-  demo: "https://ecommerce-recommender.streamlit.app/", // Replace with actual Streamlit demo link
+  demo: "#", // Replace with actual Streamlit demo link
   icon: <ShoppingCart className="w-5 h-5" />,
   featured: true,
 },
@@ -221,19 +237,32 @@ export function ProjectsSection() {
 
                     {/* Action Buttons */}
                     <div className="flex flex-col sm:flex-row gap-2">
-                      <Button size="sm" className="text-xs" asChild>
-                        <a href={project.demo} target="_blank" rel="noopener noreferrer">
-                          <ExternalLink className="w-3 h-3 mr-2" />
-                          Live Demo
-                        </a>
-                      </Button>
-                      <Button variant="outline" size="sm" className="text-xs bg-transparent" asChild>
-                        <a href={project.github} target="_blank" rel="noopener noreferrer">
-                          <Github className="w-3 h-3 mr-2" />
-                          Code
-                        </a>
-                      </Button>
-                    </div>
+  {/* Show Live Demo only if available */}
+  {project.demo && project.demo !== "#" && (
+    <Button size="sm" className="text-xs" asChild>
+      <a href={project.demo} target="_blank" rel="noopener noreferrer">
+        <ExternalLink className="w-3 h-3 mr-2" />
+        Live Demo
+      </a>
+    </Button>
+  )}
+
+  {/* Always show GitHub Code button */}
+  {project.github && (
+    <Button
+      variant="outline"
+      size="sm"
+      className="text-xs bg-transparent"
+      asChild
+    >
+      <a href={project.github} target="_blank" rel="noopener noreferrer">
+        <Github className="w-3 h-3 mr-2" />
+        Code
+      </a>
+    </Button>
+  )}
+</div>
+
                   </CardContent>
                 </div>
               </div>

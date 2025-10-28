@@ -78,11 +78,27 @@ export function SkillsSection() {
   ]
 
   const certifications = [
-    "Foundation of MERN Stack - SimliLearn",
-    "MongoDB Node.js Developer Path - SmartBridge",
-    "Winter Internship Technical Training Program - India Space Lab",
-    "Bits and Bytes of Networking - Coursera",
-  ]
+  {
+    name: "Oracle Cloud Infrastructure (OCI) 2025 Certified Generative AI Professional – Oracle University",
+    link: "https://drive.google.com/file/d/1TvBrPp69pg8urOMJH4J_yfNf7nFc__kO/view?usp=sharing",
+  },
+  {
+    name: "Oracle Cloud Infrastructure (OCI) 2025 Certified Data Science Professional – Oracle University",
+    link: "https://drive.google.com/file/d/1BPTmK1ij0elWqRRXk7P70Q7SIzTbFCpV/view?usp=sharing",
+  },
+  {
+    name: "Acquiring Data (AI Fundamentals) – Accenture / FutureSkills",
+    link: "https://drive.google.com/file/d/1_9qKmawh6XC1fiojeaMddCRdNeYisRt1/view?usp=sharing",
+  },
+  {
+    name: "Foundation of MERN Stack – SimpliLearn",
+    link: "https://drive.google.com/file/d/1Q2qOW0HLDZ1TYPc3b63sJD6NdKF8EmIh/view?usp=sharing",
+  },
+  {
+    name: "Bits and Bytes of Networking – Coursera",
+    link: "https://drive.google.com/file/d/1x6js3i9zYf-yOX7h1YF2nlP0rtdAjmVM/view?usp=sharing",
+  },
+];
 
   return (
     <section id="skills" className="py-16 bg-card/30">
@@ -126,21 +142,27 @@ export function SkillsSection() {
         </div>
 
         {/* Certifications */}
-        <div className="text-center">
-          <h3 className="text-xl font-semibold mb-6">Certifications</h3>
-          <div className="flex flex-wrap justify-center gap-2 sm:gap-3">
-            {certifications.map((cert, index) => (
-              <Badge
-                key={cert}
-                variant="outline"
-                className="px-3 py-1.5 text-xs animate-fadeInUp"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
-                {cert}
-              </Badge>
-            ))}
-          </div>
-        </div>
+        <div className="text-center mt-12">
+  <h3 className="text-xl font-semibold mb-6">Certifications</h3>
+  <div className="flex flex-wrap justify-center gap-2 sm:gap-3">
+    {certifications.map((cert, index) => (
+      <a
+        key={cert.name}
+        href={cert.link}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <Badge
+          variant="outline"
+          className="px-3 py-1.5 text-xs animate-fadeInUp cursor-pointer hover:bg-accent"
+          style={{ animationDelay: `${index * 0.1}s` }}
+        >
+          {cert.name}
+        </Badge>
+      </a>
+    ))}
+  </div>
+</div>
       </div>
     </section>
   )

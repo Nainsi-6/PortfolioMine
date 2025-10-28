@@ -67,28 +67,31 @@ export function AboutSection() {
               </CardContent>
             </Card>
 
-            <Card className="border-border bg-card gradient-card">
-              <CardContent className="p-4 sm:p-6">
-                <h4 className="font-semibold mb-3">Specializations</h4>
-                <div className="flex flex-wrap gap-2">
-                  <Badge variant="secondary" className="text-xs">
-                    MERN Stack
-                  </Badge>
-                  <Badge variant="secondary" className="text-xs">
-                    Machine Learning
-                  </Badge>
-                  <Badge variant="secondary" className="text-xs">
-                    Data Structures
-                  </Badge>
-                  <Badge variant="secondary" className="text-xs">
-                    System Design
-                  </Badge>
-                  <Badge variant="secondary" className="text-xs">
-                    API Development
-                  </Badge>
-                </div>
-              </CardContent>
-            </Card>
+           <Card className="border-border bg-card gradient-card">
+    <CardContent className="p-4 sm:p-6">
+        <h4 className="font-semibold mb-3">Specializations</h4>
+        <div className="flex flex-wrap gap-2">
+            <Badge variant="secondary" className="text-xs">
+                MERN Stack Development
+            </Badge>
+            <Badge variant="secondary" className="text-xs">
+                AI/Machine Learning
+            </Badge>
+            <Badge variant="secondary" className="text-xs">
+                Generative AI/Deep Learning
+            </Badge>
+            <Badge variant="secondary" className="text-xs">
+                Full-Stack Web (Next.js/React.js)
+            </Badge>
+            <Badge variant="secondary" className="text-xs">
+                Data Science/Analytics
+            </Badge>
+            <Badge variant="secondary" className="text-xs">
+                API Development (REST/Node.js)
+            </Badge>
+        </div>
+    </CardContent>
+</Card>
           </div>
         </div>
       </div>

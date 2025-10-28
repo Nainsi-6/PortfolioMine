@@ -47,7 +47,7 @@ export function Navigation() {
               </a>
             ))}
             <a
-  href="https://drive.google.com/file/d/1Ruyi7fVyOaQXdWIo6ZC-ehXTrgSt_sEY/view?usp=sharing"
+  href="https://drive.google.com/file/d/15Hr5KW1l-eP2fMRJBRvNoSQGfd_pR8JT/view?usp=sharing"
   target="_blank"
   rel="noopener noreferrer"
   className="ml-4 inline-flex items-center px-4 py-2 text-white text-sm font-medium rounded-lg bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 transition-colors"
