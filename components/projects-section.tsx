@@ -3,12 +3,26 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
-import { ExternalLink, Github, Calendar, Database, Brain, Users, MapPin, BarChart3, ShoppingCart, Network, Leaf, Car } from "lucide-react"
+import { ExternalLink, Github, Calendar, Database, Brain, Users, MapPin, BarChart3, ShoppingCart, Network, Leaf, Car, Film } from "lucide-react"
 // import { Database, MapPin, Users, Brain, BarChart3, ShoppingCart, Network, Leaf } from "lucide-react";
 
 
 export function ProjectsSection() {
   const projects = [
+    {
+  title: "CompetitorScan – AI Market Insights & Sentiment",
+  description:
+    "Architected a 3-tier AI-driven platform to track, analyze, and visualize market sentiment and share-of-voice across competing startups.",
+  longDescription:
+    "Built a scalable microservice system using Next.js, Express APIs, and Python ETL pipelines to process multi-source news data. Implemented zero-shot NLP classification to resolve contextual ambiguity between competitors (e.g., Swiggy vs Zomato) and generate accurate sentiment attribution. Delivered a high-performance dashboard with server-side pagination, React Query caching, and real-time trend analysis.",
+  tech: ["Next.js", "Node.js", "Python", "PostgreSQL", "NLP", "Microservices", "React Query"],
+  date: "Oct 2025",
+  github: "https://github.com/Nainsi-6/sentiment-analysis-frontend",
+  demo: "https://sentiment-analysis-frontend-liart.vercel.app/",
+  icon: <BarChart3 className="w-5 h-5" />,
+  featured: true,
+},
+
     {
       title: "CollabCampus - Campus Connect",
       description:
@@ -50,6 +64,56 @@ export function ProjectsSection() {
   featured: true,
 },
 
+{
+  title: "Autonomous QA Agent – RAG-Powered Test Generation",
+  description:
+    "Designed an autonomous QA system that generates software test cases and executable Selenium scripts directly from documentation and web page structure.",
+  longDescription:
+    "Implemented a Retrieval-Augmented Generation (RAG) pipeline using LangChain and ChromaDB to ground LLM outputs in project documentation and HTML structure. Applied dual grounding with semantic retrieval and DOM parsing to minimize hallucinations and ensure stable, accurate test execution. Built a FastAPI backend enabling traceable, context-aware QA workflows.",
+  tech: ["Python", "FastAPI", "LangChain", "ChromaDB", "LLMs", "RAG", "Selenium"],
+  date: "Sep 2025",
+  github: "https://github.com/Nainsi-6/Autonomous-QA-Agent---Final",
+  demo: "#",
+  icon: <Brain className="w-5 h-5" />,
+  featured: true,
+},
+{
+  title: "Movie Recommender System",
+  description:
+    "Engineered a hybrid AI-powered movie recommendation system combining collaborative and content-based filtering techniques.",
+  longDescription:
+    "Implemented user-based and item-based collaborative filtering using cosine similarity and TF-IDF vectorization, achieving approximately 89.5% recommendation accuracy. Built an interactive Streamlit dashboard for real-time personalized recommendations and visual insights, enabling intuitive exploration of user preferences.",
+  tech: ["Python", "Scikit-learn", "Pandas", "NLTK", "Streamlit", "Machine Learning"],
+  date: "Mar 2025",
+  github: "https://github.com/Nainsi-6/Movie-Recommendation-System-",
+  demo: "#",
+  icon: <Film className="w-5 h-5" />,
+  featured: true,
+},
+{
+  title: "Traffic Forecasting using GCN–LSTM",
+  description:
+    "Developed a hybrid deep learning model combining Graph Convolution Networks and LSTMs to forecast real-time traffic conditions with high spatial–temporal accuracy.",
+  longDescription:
+    "Designed a GCN–LSTM architecture trained on 1M+ traffic sensor records to predict traffic speed, volume, and congestion across multiple city routes. Implemented graph-based spatial modeling with temporal sequence learning to capture dynamic traffic patterns. Built data preprocessing pipelines, normalization workflows, and evaluation metrics, achieving an 18% accuracy improvement over baseline LSTM models.",
+  tech: [
+    "Python",
+    "TensorFlow",
+    "LSTM",
+    "Graph Convolution Networks",
+    "NumPy",
+    "Matplotlib",
+    "Deep Learning"
+  ],
+  date: "Mar 2025",
+  github: "https://github.com/Nainsi-6/Traffic-Forecasting-using-Graph-Convolution---LSTM-Model",
+  demo: "#",
+  icon: <Network className="w-5 h-5" />,
+  featured: true,
+},
+
+
+
     {
       title: "NagarTrack - Governance & Issue Tracking Platform",
       description:
@@ -64,19 +128,6 @@ export function ProjectsSection() {
       featured: true,
     },
     
-    {
-      title: "Pothole Detection using Deep Learning",
-      description:
-        "Built a real-time pothole detection system by integrating a trained CNN model (.h5) with OpenCV for live webcam/video stream analysis.",
-      longDescription:
-        "Implemented preprocessing (resizing, grayscale conversion, normalization) and frame-by-frame inference for pothole vs. non-pothole classification with confidence scores displayed on video frames.",
-      tech: ["Python", "TensorFlow", "OpenCV", "NumPy", "Deep Learning"],
-      date: "May 2024",
-      github: "https://github.com/Nainsi-6/Pythole-Detection-Using-ML/tree/master", // Replace with actual GitHub link
-      demo: "#", // Replace with actual demo link
-      icon: <Brain className="w-5 h-5" />,
-      featured: true,
-    },
     {
   title: "Xeno CRM - Smart Customer Management Platform",
   description:
@@ -99,29 +150,6 @@ export function ProjectsSection() {
   icon: <BarChart3 className="w-5 h-5" />,
   featured: true,
 },
-
-{
-  title: "Crop Yield Forecasting & Recommendation Model",
-  description:
-    "Engineered a data-driven machine learning pipeline to predict agricultural yields and recommend optimal crops based on soil and climate conditions.",
-  longDescription:
-    "Developed supervised ML models (Random Forest, Gradient Boosting) to analyze multi-dimensional agricultural datasets and forecast crop yields with an R² score of 0.9851. Integrated a separate recommendation system leveraging NPK ratios, temperature, humidity, and rainfall to suggest ideal crops for cultivation. Designed data visualizations using Matplotlib and Seaborn to interpret environmental dependencies for better decision-making.",
-  tech: [
-    "Python",
-    "Scikit-learn",
-    "Pandas",
-    "NumPy",
-    "Matplotlib",
-    "Seaborn",
-    "Machine Learning"
-  ],
-  date: "Jun 2024",
-  github: "https://github.com/Nainsi-6/Crop-Yield-Forecasting-Model-",
-  demo: "#",
-  icon: <Leaf className="w-5 h-5" />,
-  featured: true,
-},
-
 {
   title: "E-commerce Product Recommender",
   description:
@@ -142,29 +170,6 @@ export function ProjectsSection() {
   github: "https://github.com/Nainsi-6/E-commerce-Product-Recommender", // Replace with actual repo once created
   demo: "#", // Replace with actual Streamlit demo link
   icon: <ShoppingCart className="w-5 h-5" />,
-  featured: true,
-},
-
-
-{
-  title: "Traffic Forecasting using Graph Convolution - LSTM Model",
-  description:
-    "Developed a hybrid deep learning model combining Graph Convolution Networks and LSTMs to predict real-time traffic flow with high spatial-temporal accuracy.",
-  longDescription:
-    "Engineered a GCN–LSTM model on 1M+ traffic records to forecast speed, volume, and congestion trends across multiple city routes. Integrated feature engineering and normalization pipelines in PyTorch and TensorFlow, improving accuracy by 18% over baseline models. Visualized results through dynamic matplotlib dashboards for route-level insights.",
-  tech: [
-    "Python",
-    "PyTorch",
-    "TensorFlow",
-    "LSTM",
-    "Graph Convolution Networks",
-    "NumPy",
-    "Matplotlib"
-  ],
-  date: "Mar 2025",
-  github: "https://github.com/Nainsi-6/Traffic-Forecasting-using-Graph-Convolution---LSTM-Model",
-  demo: "#", // Add demo link if available
-  icon: <Network className="w-5 h-5" />,
   featured: true,
 },
 

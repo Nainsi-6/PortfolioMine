@@ -6,6 +6,38 @@ import { Calendar, MapPin, Award, Code, Trophy } from "lucide-react"
 
 export function ExperienceSection() {
   const experiences = [
+     {
+      title: "Software Development Engineer Intern",
+      company: "Bluestock Fintech",
+      location: "Remote",
+      duration: "Jan 2025 - Feb 2025",
+      type: "Internship",
+      description:
+        "Developed a full-stack admin dashboard to manage 500+ upcoming IPOs, reducing manual data entry errors by 40%.",
+      achievements: [
+        "Built React.js and Node.js application serving 1,000+ users",
+        "Collaborated on production-level IPO web application and REST API",
+        "Utilized GitHub for version control and enforced code review compliance",
+        "Maintained industry-standard quality throughout development process",
+      ],
+      tech: ["React.js", "Node.js", "Express.js", "MongoDB", "GitHub"],
+    },
+     {
+  title: "Data & Systems Engineering Intern",
+  company: "Indian Space Lab",
+  location: "Remote",
+  duration: "Dec 2024 - Jan 2025",
+  type: "Internship",
+  description:
+    "Worked on automated quality control systems for satellite data pipelines to improve reliability of downstream analytics.",
+  achievements: [
+    "Developed a framework to detect 1,000+ anomalies per month across 10GB+ satellite data streams",
+    "Improved anomaly detection accuracy by 25% using rule-based and statistical validation",
+    "Ensured higher data integrity for mission-critical and research applications",
+  ],
+  tech: ["Python", "Data Validation", "Anomaly Detection", "Satellite Data", "Analytics"],
+},
+
     {
       title: "Frontend Developer Intern",
       company: "Unified Mentor",
@@ -22,27 +54,13 @@ export function ExperienceSection() {
       ],
       tech: ["React.js", "CSS3", "JavaScript", "Responsive Design"],
     },
-    {
-      title: "Software Development Engineer Intern",
-      company: "Bluestock Fintech",
-      location: "Remote",
-      duration: "Jan 2025 - Feb 2025",
-      type: "Internship",
-      description:
-        "Developed a full-stack admin dashboard to manage 500+ upcoming IPOs, reducing manual data entry errors by 40%.",
-      achievements: [
-        "Built React.js and Node.js application serving 1,000+ users",
-        "Collaborated on production-level IPO web application and REST API",
-        "Utilized GitHub for version control and enforced code review compliance",
-        "Maintained industry-standard quality throughout development process",
-      ],
-      tech: ["React.js", "Node.js", "Express.js", "MongoDB", "GitHub"],
-    },
+   
+   
   ]
 
   const achievements = [
     {
-      title: "Hackathon Participation",
+      title: "Providence Leap Ideathon",
       description:
         "Cleared the first round and was recognized as a 'Next-Gen Thinker' for proposing a web app solution with SaaS/voice-enabled healthcare access.",
       icon: <Trophy className="w-5 h-5" />,
@@ -51,17 +69,17 @@ export function ExperienceSection() {
     {
       title: "Algorithmic Solutions",
       description:
-        "Developed 500+ problems on GeeksforGeeks and LeetCode, specializing in Data Structures and Algorithms (DSA) using C++.",
+        "Developed 700+ problems on GeeksforGeeks and LeetCode, specializing in Data Structures and Algorithms (DSA) using C++ and Python.",
       icon: <Code className="w-5 h-5" />,
       date: "Ongoing",
     },
     {
-      title: "Technical Leadership",
-      description:
-        "Contributed to managing 'Game Flix 2.0,' a university-wide event during the ADVITIYA 2024 tech fest.",
-      icon: <Award className="w-5 h-5" />,
-      date: "Aug 2023",
-    },
+  title: "HP Power Lab 2.0 – Prototype Round (Ongoing)",
+  description:
+     "Cleared Round 2 of HP Power Lab 2.0 and currently working on an AI + IoT–based oil traceability prototype focused on data standardization and EPR compliance.",
+  icon: <Award className="w-5 h-5" />,
+  date: "Nov 2025 – Present",
+},
   ]
 
   return (

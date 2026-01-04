@@ -31,11 +31,11 @@ export function AboutSection() {
             {/* Quick Stats */}
             <div className="grid grid-cols-2 gap-3 mt-6">
               <div className="text-center p-3 bg-card rounded-lg border">
-                <div className="text-xl font-bold text-primary">500+</div>
+                <div className="text-xl font-bold text-primary">700+</div>
                 <div className="text-xs text-muted-foreground">DSA Problems Solved</div>
               </div>
               <div className="text-center p-3 bg-card rounded-lg border">
-                <div className="text-xl font-bold text-primary">8.47</div>
+                <div className="text-xl font-bold text-primary">8.51</div>
                 <div className="text-xs text-muted-foreground">CGPA</div>
               </div>
             </div>
@@ -59,7 +59,7 @@ export function AboutSection() {
                         2022 - 2026
                       </div>
                       <Badge variant="secondary" className="text-xs">
-                        CGPA: 8.47/10
+                        CGPA: 8.51/10
                       </Badge>
                     </div>
                   </div>
@@ -78,7 +78,7 @@ export function AboutSection() {
                 AI/Machine Learning
             </Badge>
             <Badge variant="secondary" className="text-xs">
-                Generative AI/Deep Learning
+                Generative AI
             </Badge>
             <Badge variant="secondary" className="text-xs">
                 Full-Stack Web (Next.js/React.js)

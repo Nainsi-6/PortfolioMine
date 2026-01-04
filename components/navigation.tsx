@@ -79,7 +79,7 @@ export function Navigation() {
             ))}
             <Button size="sm" className="mt-4 w-full">
                 <a
-    href="https://drive.google.com/file/d/1Ruyi7fVyOaQXdWIo6ZC-ehXTrgSt_sEY/view?usp=sharing" // 🔗 Replace with your resume link
+    href="https://drive.google.com/file/d/10UjvMOXJyMUvTuHmcLEhvawFJMIvfQN7/view?usp=sharing" // 🔗 Replace with your resume link
     target="_blank"
     rel="noopener noreferrer"
   ></a>

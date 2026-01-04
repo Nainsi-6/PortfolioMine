@@ -20,62 +20,39 @@ import {
 } from "lucide-react"
 
 export function SkillsSection() {
-  const skillCategories = [
-    {
-      title: "Frontend Development",
-      icon: <Code className="w-5 h-5" />,
-      skills: [
-        { name: "React.js", level: 90, icon: <Code className="w-4 h-4 text-blue-500" /> },
-        { name: "JavaScript", level: 85, icon: <FileCode className="w-4 h-4 text-yellow-500" /> },
-        { name: "HTML/CSS", level: 90, icon: <Globe className="w-4 h-4 text-orange-500" /> },
-        { name: "Tailwind CSS", level: 85, icon: <Palette className="w-4 h-4 text-cyan-500" /> },
-        { name: "Next.js", level: 80, icon: <Layers className="w-4 h-4 text-gray-300" /> },
-      ],
-    },
-    {
-      title: "Backend Development",
-      icon: <Database className="w-5 h-5" />,
-      skills: [
-        { name: "Node.js", level: 80, icon: <Server className="w-4 h-4 text-green-500" /> },
-        { name: "Express.js", level: 75, icon: <Zap className="w-4 h-4 text-gray-400" /> },
-        { name: "MongoDB", level: 80, icon: <Database className="w-4 h-4 text-green-600" /> },
-        { name: "MySQL", level: 75, icon: <Database className="w-4 h-4 text-blue-600" /> },
-        { name: "REST APIs", level: 85, icon: <Globe className="w-4 h-4 text-purple-500" /> },
-      ],
-    },
-    {
-      title: "Programming Languages",
-      icon: <Cpu className="w-5 h-5" />,
-      skills: [
-        { name: "Python", level: 85, icon: <Cpu className="w-4 h-4 text-blue-400" /> },
-        { name: "C++", level: 80, icon: <Terminal className="w-4 h-4 text-blue-700" /> },
-        { name: "JavaScript", level: 85, icon: <FileCode className="w-4 h-4 text-yellow-500" /> },
-        { name: "SQL", level: 75, icon: <Database className="w-4 h-4 text-orange-600" /> },
-      ],
-    },
-    {
-      title: "Machine Learning & AI",
-      icon: <Brain className="w-5 h-5" />,
-      skills: [
-        { name: "TensorFlow", level: 75, icon: <Brain className="w-4 h-4 text-orange-500" /> },
-        { name: "OpenCV", level: 80, icon: <Brain className="w-4 h-4 text-green-500" /> },
-        { name: "NumPy", level: 85, icon: <Brain className="w-4 h-4 text-blue-600" /> },
-        { name: "Pandas", level: 80, icon: <Brain className="w-4 h-4 text-purple-600" /> },
-        { name: "NLP", level: 70, icon: <Brain className="w-4 h-4 text-pink-500" /> },
-      ],
-    },
-    {
-      title: "Tools & Technologies",
-      icon: <Wrench className="w-5 h-5" />,
-      skills: [
-        { name: "Git/GitHub", level: 85, icon: <GitBranch className="w-4 h-4 text-orange-600" /> },
-        { name: "VS Code", level: 90, icon: <Code className="w-4 h-4 text-blue-500" /> },
-        { name: "Figma", level: 70, icon: <Palette className="w-4 h-4 text-purple-500" /> },
-        { name: "Supabase", level: 75, icon: <Database className="w-4 h-4 text-green-500" /> },
-        { name: "Vercel", level: 80, icon: <Globe className="w-4 h-4 text-gray-300" /> },
-      ],
-    },
-  ]
+const skillCategories = [
+  {
+    title: "Frontend",
+    icon: Code,
+    skills: ["React", "Next.js", "JavaScript", "HTML", "CSS", "Tailwind"],
+  },
+  {
+    title: "Backend",
+    icon: Server,
+    skills: ["Node.js", "Express", "FastAPI", "REST APIs"],
+  },
+  {
+    title: "Databases",
+    icon: Database,
+    skills: ["MongoDB", "PostgreSQL", "MySQL"],
+  },
+  {
+    title: "Languages",
+    icon: Terminal,
+    skills: ["Python", "JavaScript", "C++"],
+  },
+  {
+    title: "ML / Data",
+    icon: Brain,
+    skills: ["NumPy", "Pandas", "Scikit-learn", "NLP", "LLMs", "LangChain", "Seaborn", "Matplotlib", "Tensorflow", "Keras"],
+  },
+  {
+    title: "Tools",
+    icon: Wrench,
+    skills: ["GitHub", "Git", "AWS", "Vercel", "Render", "VS Code"],
+  },
+]
+
 
   const certifications = [
   {
@@ -110,36 +87,36 @@ export function SkillsSection() {
           </p>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 mb-12">
-          {skillCategories.map((category, index) => (
-            <Card
-              key={category.title}
-              className="border-border bg-card animate-fadeInUp gradient-card"
-              style={{ animationDelay: `${index * 0.1}s` }}
-            >
-              <CardContent className="p-4 sm:p-6">
-                <div className="flex items-center space-x-2 mb-4">
-                  {category.icon}
-                  <h3 className="text-lg font-semibold">{category.title}</h3>
-                </div>
-                <div className="space-y-3">
-                  {category.skills.map((skill) => (
-                    <div key={skill.name} className="space-y-1.5">
-                      <div className="flex justify-between items-center">
-                        <div className="flex items-center space-x-2">
-                          {skill.icon}
-                          <span className="text-sm font-medium">{skill.name}</span>
-                        </div>
-                        <span className="text-xs text-muted-foreground">{skill.level}%</span>
-                      </div>
-                      <Progress value={skill.level} className="h-1.5" />
-                    </div>
-                  ))}
-                </div>
-              </CardContent>
-            </Card>
+    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
+  {skillCategories.map((category) => {
+    const Icon = category.icon
+    return (
+      <div
+        key={category.title}
+        className="p-6 rounded-xl border border-white/10 bg-background/40"
+      >
+        {/* Header */}
+        <div className="flex items-center gap-3 mb-4">
+          <Icon className="w-5 h-5 text-primary" />
+          <h3 className="text-base font-semibold tracking-wide">
+            {category.title}
+          </h3>
+        </div>
+
+        {/* Skills */}
+        <div className="grid grid-cols-3 gap-3 text-sm text-muted-foreground">
+          {category.skills.map((skill) => (
+            <span key={skill} className="opacity-90">
+              {skill}
+            </span>
           ))}
         </div>
+      </div>
+    )
+  })}
+</div>
+
+
 
         {/* Certifications */}
         <div className="text-center mt-12">
